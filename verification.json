@@ -1,0 +1,12 @@
+{
+  "version": "0.1.1",
+  "python_compile": "OK",
+  "sprinklers": 8,
+  "adjusted_area_ft2": 1020.0,
+  "standpipe_gpm": 750.0,
+  "design_flow_gpm": 750.0,
+  "design_pressure_psi": 155.602,
+  "storage_m3": 197.24,
+  "pump_status": "CUMPLE",
+  "driver_hp": 100.0
+}

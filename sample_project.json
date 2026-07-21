@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "name": "Proyecto RCI demostrativo",
+    "location": "Colombia",
+    "designer": "Alex Garzon"
+  },
+  "inputs": {
+    "risk": "Ordinario 1",
+    "system_type": "Húmedo",
+    "response_type": "Respuesta rápida",
+    "k_factor": 5.6,
+    "standpipe_class": "Clase I",
+    "fully_sprinklered": true
+  }
+}
